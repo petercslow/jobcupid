@@ -1,14 +1,67 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Job Match</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <h1>AI Job Match</h1>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h2>Find Your Dream Job, Faster.</h2>
+            <p>Let our AI analyze your resume and match you with the perfect opportunities.</p>
+            <a href="#app" class="cta-button">Get Started</a>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="feature-card">
+            <i class="fas fa-file-arrow-up"></i>
+            <h3>Upload Your Resume</h3>
+            <p>Quickly upload your resume in .txt, .pdf, or .docx format.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-search"></i>
+            <h3>Instant Job Matches</h3>
+            <p>Get immediate job recommendations based on your skills and experience.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-lightbulb"></i>
+            <h3>AI-Powered Suggestions</h3>
+            <p>Receive smart tips to tailor your resume for each job application.</p>
+        </div>
+    </section>
+
+    <main id="app">
+        <div class="upload-container">
+            <div class="drop-zone">
+                <input type="file" id="resume-file" accept=".txt,.pdf,.docx" hidden>
+                <i class="fas fa-cloud-upload-alt"></i>
+                <p>Drag & drop your resume here, or click to select a file</p>
+            </div>
+            <div class="file-status"></div>
+        </div>
+
+        <div class="search-section">
+            <input type="text" id="search-query" placeholder="Enter job title, skill, or keyword...">
+            <button id="search-button">Search Jobs</button>
+        </div>
+
+        <div id="results-section" class="results-section"></div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.18/mammoth.browser.min.js"></script>
+    <script>
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.worker.min.js';
+    </script>
+    <script src="main.js"></script>
 </body>
 </html>

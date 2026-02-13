@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Frontend Developer",
+        "company": "Tech Solutions Inc.",
+        "description": "Developing and maintaining user-facing features for our web applications.",
+        "keywords": ["javascript", "react", "css", "html", "frontend"]
+    },
+    {
+        "title": "Backend Developer",
+        "company": "Data Systems Co.",
+        "description": "Building and maintaining the server-side logic of our applications.",
+        "keywords": ["nodejs", "python", "java", "sql", "backend", "api"]
+    },
+    {
+        "title": "Full Stack Developer",
+        "company": "Innovative Tech",
+        "description": "Working on both the frontend and backend of our web applications.",
+        "keywords": ["javascript", "react", "nodejs", "sql", "fullstack"]
+    },
+    {
+        "title": "UI/UX Designer",
+        "company": "Creative Minds",
+        "description": "Designing user-friendly interfaces and experiences for our products.",
+        "keywords": ["ui", "ux", "figma", "sketch", "design", "wireframing"]
+    }
+]
